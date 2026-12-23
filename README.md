@@ -3,10 +3,11 @@
 <div align="center">
 
 <picture>
-  <img src="https://raw.githubusercontent.com/avan-codes/avan-codes/main/readme_image_1.png" alt="Pranjal Saini — AI/ML Engineer" width="100%" />
-
-
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/main/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/main/light.svg">
+  <img alt="Pranjal Saini — AI/ML Engineer" src="https://raw.githubusercontent.com/avan-codes/avan-codes/main/light.svg">
 </picture>
+
 </div>
 
 <div align="center">
