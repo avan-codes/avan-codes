@@ -4,7 +4,21 @@
  
 AI/ML engineer from Barabanki, India. I build language models and retrieval systems in PyTorch.
  
-[Portfolio](https://pranjal-saini.vercel.app) · [LinkedIn](https://www.linkedin.com/in/pranjal-saini/) · [Hugging Face](https://huggingface.co/pranjalsaini) · [X](https://x.com/advait_pranjal) · [Instagram](https://instagram.com/code_ninja_offsec/) · [Email](mailto:pranjalsaini05858@gmail.com)
+<div align="center">
+ 
+<a href="https://www.linkedin.com/in/pranjal-saini/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://instagram.com/code_ninja_offsec/"><img src="https://img.shields.io/badge/Instagram-180707?style=for-the-badge&logo=instagram&logoColor=EF4444&labelColor=180707" alt="Instagram" /></a>
+&nbsp;
+<a href="https://x.com/advait_pranjal"><img src="https://img.shields.io/badge/X-180707?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+&nbsp;
+<a href="mailto:pranjalsaini05858@gmail.com"><img src="https://img.shields.io/badge/Email-180707?style=for-the-badge&logo=gmail&logoColor=EF4444&labelColor=180707" alt="Email" /></a>
+&nbsp;
+<a href="https://pranjal-saini.vercel.app"><img src="https://img.shields.io/badge/Portfolio-180707?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+&nbsp;
+<a href="https://huggingface.co/pranjalsaini"><img src="https://img.shields.io/badge/HuggingFace-180707?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
+ 
+</div>
  
 ## My story
  
@@ -17,6 +31,31 @@ A year later, at Xane AI, I went a level deeper and built a 21M-parameter GPT fr
 Now I'm a research intern at my college, working on kidney stone detection from CT scans. A fine-tuned VGG16 did far better than the CNN I designed myself, and I'm writing up the comparison.
  
 I like building the whole path: data, model, evaluation, and an API that someone can call.
+ 
+## GitHub stats
+ 
+<div align="center">
+ 
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=avan-codes&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=EF4444&icon_color=DC2626&text_color=FCA5A5&bg_color=180707&card_width=500" alt="GitHub stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=avan-codes&layout=compact&langs_count=8&hide_border=true&title_color=EF4444&text_color=FCA5A5&bg_color=180707&card_width=500" alt="Top languages" />
+ 
+<br/>
+ 
+<img width="100%" src="https://streak-stats.demolab.com/?user=avan-codes&hide_border=true&background=180707&stroke=EF4444&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&sideLabels=FCA5A5&currStreakNum=FCA5A5&sideNums=FCA5A5&dates=DC2626&titleColor=EF4444&card_width=1180" alt="GitHub streak" />
+ 
+</div>
+ 
+## Contribution snake
+ 
+<div align="center">
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/avan-codes/avan-codes/output/github-snake.svg" />
+</picture>
+ 
+</div>
  
 ## Projects
  
