@@ -129,10 +129,25 @@ I'm obsessed with **Machine Learning, AI systems, and research-driven projects**
 
 ### 📌 Featured Projects
 
-| Project | Description | Stack | Link |
-|---------|-------------|-------|------|
-| **SQLGPT** | Natural Language to SQL — 10M/15M/30M GPTs from scratch, WikiSQL 36% exact match, 0.86 BLEU, sandboxed read-only SQLite evaluator + 36-test pytest suite | Python, PyTorch, FastAPI | [github.com/avan-codes/SQLGPT](https://github.com/avan-codes/SQLGPT) |
-| **Mind-R3** | Psychology Intelligence RAG — ~242K vectors, source-cited answers, 4.67/5 faithfulness (LLM-judge) | FastAPI, React, FAISS, LangChain | [github.com/avan-codes/mind-r3](https://github.com/avan-codes/mind-r3) |
+**Kidney Disease Classification — CT Scan Research**
+End-to-end medical imaging research classifying kidney CT scans into Stone vs Non-Stone using deep learning. Benchmarks VGG16, ResNet50, GoogLeNet transfer-learning baselines against a from-scratch Custom CNN; VGG16 leads at 82.3% test accuracy. Includes training pipeline, confusion matrices, and a FastAPI inference API.
+`Python` `PyTorch` `Transfer Learning` `CNN` `VGG16` `ResNet50` `GoogLeNet` `FastAPI` · [GitHub](#) · [Live Demo](#)
+
+**SQL-GPT — Text-to-SQL LLM from Scratch**
+10M–30M parameter Transformer language models trained from scratch in PyTorch on WikiSQL for text-to-SQL generation. Instruction fine-tuning, execution-guided decoding, beam search, evaluation with exact match / BLEU / execution accuracy. Model cards published on Hugging Face under MIT.
+`PyTorch` `Transformers` `LLM` `Text-to-SQL` `WikiSQL` `Hugging Face` `Instruction Tuning` · [github.com/avan-codes/SQLGPT](https://github.com/avan-codes/SQLGPT) · [Live Demo](#)
+
+**Mind-R3 — Psychology Intelligence RAG**
+Domain-specific RAG system integrating knowledge from 100+ psychology and dark psychology books for contextual retrieval and source-grounded psychological research. Covers cognitive psychology, behavioural analysis, persuasion, manipulation, cognitive biases, and human behaviour.
+`Python` `LangChain` `RAG` `LLM APIs` `Vector Databases` · [github.com/avan-codes/mind-r3](https://github.com/avan-codes/mind-r3) · [GitHub](#) · [Live Demo](#)
+
+**Stock Sight**
+End-to-end full-stack ML app for forecasting Apple stock prices using historical time-series data, LSTM modeling, walk-forward evaluation, and backtesting.
+`Python` `TensorFlow/Keras` `Scikit-Learn` `FastAPI` `React.js` `Tailwind` `Pandas` `NumPy` `Docker` · [Live Demo](#) · [GitHub](#)
+
+**WineSynth**
+Wine quality prediction system built on the Red Wine dataset with feature engineering, hyperparameter tuning, and a Random Forest classifier.
+`Python` `Scikit-Learn` `Random Forest` `Feature Engineering` `Hyperparameter Tuning` · [GitHub](#) · [Live Demo](#)
 
 ---
 
