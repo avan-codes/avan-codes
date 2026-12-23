@@ -10,6 +10,10 @@
 
 </div>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/avan-codes/avan-codes/main/readme_image_1.png" alt="Pranjal Saini — AI/ML Engineer" width="100%" />
+</div>
+
 ## 👋 About Me
 
 I don't just *learn* AI — I **break it, rebuild it, and ship it**.
