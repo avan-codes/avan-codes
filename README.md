@@ -74,12 +74,12 @@ I'm obsessed with **Machine Learning, AI systems, and research-driven projects**
      Fork github.com/anuraghazra/github-readme-stats, deploy to Vercel,
      add PAT_1 env var, then put your instance URL here. -->
 
-<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api?username=avan-codes&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="stats" />
-<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=avan-codes&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="top langs" />
+<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api?username=avan-codes&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=EF4444&icon_color=DC2626&text_color=FCA5A5&bg_color=180707&card_width=500" alt="stats" />
+<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=avan-codes&layout=compact&langs_count=8&hide_border=true&title_color=EF4444&text_color=FCA5A5&bg_color=180707&card_width=500" alt="top langs" />
 
 <br/>
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=avan-codes&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
+<img width="100%" src="https://streak-stats.demolab.com/?user=avan-codes&hide_border=true&background=180707&stroke=EF4444&ring=DC2626&fire=EF4444&currStreakLabel=EF4444&sideLabels=FCA5A5&currStreakNum=FCA5A5&sideNums=FCA5A5&dates=DC2626&titleColor=EF4444&card_width=1180" alt="streak" />
 
 </div>
 
@@ -110,23 +110,23 @@ I'm obsessed with **Machine Learning, AI systems, and research-driven projects**
 </a>
 &nbsp;&nbsp;
 <a href="https://instagram.com/code_ninja_offsec/">
-  <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-180707?style=for-the-badge&logo=instagram&logoColor=EF4444&labelColor=180707" alt="Instagram" />
 </a>
 &nbsp;&nbsp;
 <a href="https://x.com/advait_pranjal">
-  <img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  <img src="https://img.shields.io/badge/X-180707?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
 &nbsp;&nbsp;
 <a href="mailto:pranjalsaini05858@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-180707?style=for-the-badge&logo=gmail&logoColor=EF4444&labelColor=180707" alt="Email" />
 </a>
 &nbsp;&nbsp;
 <a href="https://pranjal-saini.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-180707?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
 &nbsp;&nbsp;
 <a href="https://huggingface.co/pranjalsaini">
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/HuggingFace-180707?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 </a>
 
 </div>
