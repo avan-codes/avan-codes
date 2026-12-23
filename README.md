@@ -8,16 +8,15 @@ AI/ML engineer from Barabanki, India. I build language models and retrieval syst
  
 <a href="https://www.linkedin.com/in/pranjal-saini/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 &nbsp;
-<a href="https://instagram.com/avanish.rootx/"><img src="https://img.shields.io/badge/Instagram-180707?style=for-the-badge&logo=instagram&logoColor=EF4444&labelColor=180707" alt="Instagram" /></a>
-&nbsp;
-<a href="https://x.com/advait_pranjal"><img src="https://img.shields.io/badge/X-180707?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-&nbsp;
-<a href="mailto:pranjalsaini05858@gmail.com"><img src="https://img.shields.io/badge/Email-180707?style=for-the-badge&logo=gmail&logoColor=EF4444&labelColor=180707" alt="Email" /></a>
-&nbsp;
 <a href="https://pranjal-saini.vercel.app"><img src="https://img.shields.io/badge/Portfolio-180707?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 &nbsp;
 <a href="https://huggingface.co/pranjalsaini"><img src="https://img.shields.io/badge/HuggingFace-180707?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
- 
+&nbsp;
+<a href="mailto:pranjalsaini05858@gmail.com"><img src="https://img.shields.io/badge/Email-180707?style=for-the-badge&logo=gmail&logoColor=EF4444&labelColor=180707" alt="Email" /></a>
+&nbsp;
+<a href="https://x.com/advait_pranjal"><img src="https://img.shields.io/badge/X-180707?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+&nbsp;
+<a href="https://instagram.com/avanish.rootx/"><img src="https://img.shields.io/badge/Instagram-180707?style=for-the-badge&logo=instagram&logoColor=EF4444&labelColor=180707" alt="Instagram" /></a>
 </div>
  
 ## My story
