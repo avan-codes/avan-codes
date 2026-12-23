@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f0f2f5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e9ecef;stop-opacity:1" />
+    </linearGradient>
+    <style>
+      .terminal { fill: url(#bgLight); stroke: #adb5bd; stroke-width: 2; rx: 8; }
+      .header { fill: #dee2e6; }
+      .dot { fill: #dc3545; }
+      .dot:nth-child(2) { fill: #ffc107; }
+      .dot:nth-child(3) { fill: #28a745; }
+      .text { fill: #212529; font-family: 'Courier New', Courier, monospace; font-size: 16px; }
+      .name { fill: #0d6efd; font-weight: bold; font-size: 22px; }
+      .role { fill: #495057; font-size: 15px; }
+      .cursor { fill: #0d6efd; animation: blink 1s infinite; }
+      @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+      .prompt { fill: #198754; font-weight: bold; }
+      .cmd { fill: #212529; }
+    </style>
+  </defs>
+
+  <!-- Terminal window -->
+  <rect class="terminal" x="20" y="20" width="1160" height="240" />
+  <rect class="header" x="20" y="20" width="1160" height="34" rx="8 8 0 0" />
+  <circle class="dot" cx="44" cy="37" r="6" />
+  <circle class="dot" cx="64" cy="37" r="6" />
+  <circle class="dot" cx="84" cy="37" r="6" />
+
+  <!-- Terminal content -->
+  <text x="50" y="80" class="prompt">$</text>
+  <text x="75" y="80" class="cmd">whoami</text>
+
+  <text x="50" y="115" class="prompt">$</text>
+  <text x="75" y="115" class="cmd">cat ~/banner.txt</text>
+
+  <text x="50" y="150" class="name">Pranjal Saini</text>
+  <text x="50" y="178" class="role">AI/ML Engineer | NLP Engineer | LLM Engineer</text>
+  <text x="50" y="204" class="text">Building LLMs from scratch &amp; grounded RAG systems in PyTorch.</text>
+  <text x="50" y="228" class="text">Barabanki, Uttar Pradesh, India  |  Remote (India only)</text>
+
+  <text x="50" y="256" class="prompt">$</text>
+  <text x="75" y="256" class="cmd">_</text>
+  <text x="90" y="256" class="cursor">█</text>
+</svg>

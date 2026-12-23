@@ -1,14 +1,25 @@
 ﻿# 💫 About Me:
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/main/dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/main/light.svg">
+  <img alt="Pranjal Saini — AI/ML Engineer" src="https://raw.githubusercontent.com/avan-codes/avan-codes/main/light.svg">
+</picture>
+
+</div>
+
 ## 👋 About Me
 
-I don’t just *learn* AI — I **break it, rebuild it, and ship it**.
+I don't just *learn* AI — I **break it, rebuild it, and ship it**.
 
-I’m obsessed with **Machine Learning, AI systems, and research-driven projects**.  
-Tutorials are fine. **Execution is better.**
+I'm obsessed with **Machine Learning, AI systems, and research-driven projects**. Tutorials are fine. **Execution is better.**
 
 ---
 
 ## 🧠 Focus Areas
+
 - 🤖 **Machine Learning & Deep Learning**
 - 🧪 **AI Research mindset** (experiments > theory dumps)
 - ⚙️ **System-level thinking** (pipelines, automation, scalability)
@@ -17,25 +28,29 @@ Tutorials are fine. **Execution is better.**
 ---
 
 ## 🛠 Tech Stack
-- **Language:** Python  
-- **ML/DL:** NumPy, Pandas, Scikit-learn, TensorFlow / PyTorch  
-- **Data:** Matplotlib, Seaborn, Feature Engineering  
-- **Tools:** Git, GitHub, Jupyter, Colab, Linux  
-- **Mindset:** Build → Test → Fail → Optimize → Repeat
+
+- **Language:** Python, JavaScript
+- **ML/DL:** NumPy, Pandas, Scikit-learn, TensorFlow / PyTorch, ANN, CNN, RNN, Transformers, Transfer Learning
+- **LLMs & GenAI:** GPT Architecture, Hugging Face Transformers, LoRA, QLoRA, SFT, Prompt Engineering
+- **RAG & NLP:** LangChain, ChromaDB, FAISS, Vector Databases, Tokenization, Seq2Seq, Text Summarization
+- **Backend & Frontend:** FastAPI, Pydantic, Docker, REST APIs, React.js, Tailwind CSS
+- **Tools:** Git, GitHub, Linux, Google Colab, Jupyter, Claude Code, Codex
 
 ---
 
 ## 📊 What I Build
+
 - 🔥 End-to-end ML projects (not toy notebooks)
 - 📈 Real-world datasets, not clean Kaggle fairy tales
 - 🧠 Models with **logic + math + intuition**
 - ⚡ Automation & AI-powered workflows
 
-> If it doesn’t solve a problem, it’s not a project.
+> If it doesn't solve a problem, it's not a project.
 
 ---
 
 ## 🚀 Current Mission
+
 - Build **production-ready ML projects**
 - Go deep into **model internals & optimization**
 - Think like a **researcher**, execute like an **engineer**
@@ -43,6 +58,7 @@ Tutorials are fine. **Execution is better.**
 ---
 
 ## 🧩 Core Beliefs
+
 - Projects expose skill. Certificates hide weakness.
 - Clean code is power.
 - Consistency beats talent.
@@ -50,25 +66,95 @@ Tutorials are fine. **Execution is better.**
 
 ---
 
-⭐ Star what’s useful.  
-👀 Watch if you care about **real ML, real systems, real growth**.
+## 📊 GitHub Stats
 
+<div align="center">
 
+<!-- TODO: Replace YOUR-INSTANCE below with your self-hosted Vercel URL from Phase 2.
+     Fork github.com/anuraghazra/github-readme-stats, deploy to Vercel,
+     add PAT_1 env var, then put your instance URL here. -->
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/code_ninja_offsec) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pranjal-saini) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Pranjal98607661) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](https://mailto:pranjalsaini05858@gmail.com) 
+<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api?username=avan-codes&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&title_color=22D3EE&icon_color=A78BFA&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="stats" />
+<img width="49%" src="https://YOUR-INSTANCE.vercel.app/api/top-langs/?username=avan-codes&layout=compact&langs_count=8&hide_border=true&title_color=22D3EE&text_color=94A3B8&bg_color=0A101F&card_width=500" alt="top langs" />
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![XFCE](https://img.shields.io/badge/XFCE-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=avan-codes&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=avan-codes&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=avan-codes&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+<img width="100%" src="https://streak-stats.demolab.com/?user=avan-codes&hide_border=true&background=0A101F&stroke=22D3EE&ring=A78BFA&fire=10B981&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&titleColor=22D3EE&card_width=1180" alt="streak" />
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=pranjalsaini369&icon=2&color=5)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/avan-codes/avan-codes/output/github-snake.svg" />
+  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/avan-codes/avan-codes/output/github-snake.svg" />
+</picture>
+
+</div>
+
+> The snake workflow (`.github/workflows/snake.yml`) is committed. Once the first Actions run goes green, the `output` branch is created and the snake image appears. It regenerates every 12 hours. To force it: Actions → Generate Snake Animation → Run workflow.
+
+---
+
+## 🌐 Socials
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/pranjal-saini/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="https://instagram.com/code_ninja_offsec/">
+  <img src="https://img.shields.io/badge/Instagram-0A101F?style=for-the-badge&logo=instagram&logoColor=A78BFA&labelColor=0A101F" alt="Instagram" />
+</a>
+&nbsp;&nbsp;
+<a href="https://x.com/advait_pranjal">
+  <img src="https://img.shields.io/badge/X-black?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:pranjalsaini05858@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0A101F?style=for-the-badge&logo=gmail&logoColor=10B981&labelColor=0A101F" alt="Email" />
+</a>
+&nbsp;&nbsp;
+<a href="https://pranjal-saini.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-0A101F?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+&nbsp;&nbsp;
+<a href="https://huggingface.co/pranjalsaini">
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</a>
+
+</div>
+
+---
+
+### 📌 Featured Projects
+
+| Project | Description | Stack | Link |
+|---------|-------------|-------|------|
+| **SQLGPT** | Natural Language to SQL — 10M/15M/30M GPTs from scratch, WikiSQL 36% exact match, 0.86 BLEU, sandboxed read-only SQLite evaluator + 36-test pytest suite | Python, PyTorch, FastAPI | [github.com/avan-codes/SQLGPT](https://github.com/avan-codes/SQLGPT) |
+| **Mind-R3** | Psychology Intelligence RAG — ~242K vectors, source-cited answers, 4.67/5 faithfulness (LLM-judge) | FastAPI, React, FAISS, LangChain | [github.com/avan-codes/mind-r3](https://github.com/avan-codes/mind-r3) |
+
+---
+
+### 🏆 Achievements
+
+- Finalist, TNX-CODATHON 2K26 (top 40 of 538 teams)
+- Appreciation, RIFT '26 Hackathon
+- Appreciation, EY Techathon
+- LoR from eDC, IIT Delhi
+
+---
+
+### 🎓 Education
+
+**Diploma in Computer Science and Engineering** (Pursuing) — Government Polytechnic Unnao, Expected June 2027
+
+---
+
+⭐ Star what's useful. 👀 Watch if you care about **real ML, real systems, real growth**.
